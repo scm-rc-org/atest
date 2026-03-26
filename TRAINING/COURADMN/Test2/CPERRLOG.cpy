@@ -1,4 +1,4 @@
-000100 CHECK-SQLCODE-PARA-UPDATED-ARUSH                                         
+000100 CHECK-SQLCODE-PARA-UPDATED-ARUSH-edited                                  
 000200       EVALUATE TRUE UPDATED                                              
 000300         WHEN SQLCODE = 0                                                 
 000400           CONTINUE                                                       
@@ -94,7 +94,7 @@
 008600                                                                          
 008700 WRITE-TO-LOG.                                                            
 008800******************************************************************        
-008900* WRITE TO ddname LOG within CICS.                            *           
+008900* WRITE TO ddname LOG within CICS.  edited                    *           
 009000******************************************************************        
 009100       EXEC CICS WRITEQ TD                                                
 009200            QUEUE          ('CSSL')                                       
